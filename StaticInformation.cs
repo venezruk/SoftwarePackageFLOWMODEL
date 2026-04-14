@@ -22,19 +22,19 @@ namespace SoftwarePackageFLOWMODEL
 
             string GreetingText = "";
 
-            if ((CurrentTime > 0) && (CurrentTime < 4))
+            if ((CurrentTime >= 0) && (CurrentTime < 4))
             {
                 GreetingText = $"Доброй ночи, {Information.Name}!";
             }
-            else if ((CurrentTime > 4) && (CurrentTime < 12))
+            else if ((CurrentTime >= 4) && (CurrentTime < 12))
             {
                 GreetingText = $"Доброе утро, {Information.Name}!";
             }
-            else if ((CurrentTime > 12) && (CurrentTime < 18))
+            else if ((CurrentTime >= 12) && (CurrentTime < 18))
             {
                 GreetingText = $"Добрый день, {Information.Name}!";
             }
-            else if ((CurrentTime > 18) && (CurrentTime < 23))
+            else if ((CurrentTime >= 18) && (CurrentTime < 23))
             {
                 GreetingText = $"Добрый вечер, {Information.Name}!";
             }

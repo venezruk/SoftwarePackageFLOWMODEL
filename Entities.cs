@@ -2,7 +2,7 @@
 
 namespace SoftwarePackageFLOWMODEL
 {
-    public class User
+    public class User : IEntityWithId
     {
 
         [Key]

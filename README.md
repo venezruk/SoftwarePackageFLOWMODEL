@@ -1,1 +1,2 @@
 # SoftwarePackageFLOWMODEL
+Десктопное графическое приложение FLOWMODEL
